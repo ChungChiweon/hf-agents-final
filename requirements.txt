@@ -1,0 +1,5 @@
+requests
+smolagents[toolkit,openai]
+python-dotenv
+pandas
+openpyxl

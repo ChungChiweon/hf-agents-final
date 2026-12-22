@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+files/
+answers.json
+run.log
+answers*.json
+questions.json
